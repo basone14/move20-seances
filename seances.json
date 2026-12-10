@@ -13,7 +13,7 @@
           "reps": 10,
           "sets": 2,
           "seconds": 30,
-          "rest": 20,
+          "rest": 0,
           "linkNext": true
         },
         {
@@ -23,7 +23,7 @@
           "reps": 10,
           "sets": 3,
           "seconds": 30,
-          "rest": 20,
+          "rest": 0,
           "linkNext": true
         },
         {
@@ -33,7 +33,7 @@
           "reps": 10,
           "sets": 3,
           "seconds": 30,
-          "rest": 20
+          "rest": 30
         },
         {
           "id": "e-mxhexgpl-vprf2",
