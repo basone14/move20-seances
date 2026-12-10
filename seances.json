@@ -41,6 +41,15 @@
           "sets": 3,
           "seconds": 40,
           "rest": 20
+        },
+        {
+          "id": "e-mxhexoql-nalmr",
+          "exerciseId": "cercles-de-bras-tendus",
+          "mode": "time",
+          "reps": 10,
+          "sets": 3,
+          "seconds": 40,
+          "rest": 20
         }
       ],
       "cooldown": []
