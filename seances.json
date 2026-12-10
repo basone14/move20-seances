@@ -50,6 +50,15 @@
           "sets": 3,
           "seconds": 40,
           "rest": 20
+        },
+        {
+          "id": "e-mxheyw1p-bphq4",
+          "exerciseId": "planche-sur-les-avant-bras",
+          "mode": "time",
+          "reps": 10,
+          "sets": 3,
+          "seconds": 40,
+          "rest": 20
         }
       ],
       "cooldown": []
