@@ -5,17 +5,7 @@
       "title": "Séance 1",
       "focus": "",
       "warmup": [],
-      "main": [
-        {
-          "id": "e-mxhdq97x-kr9eh",
-          "exerciseId": "pompes-pieds-sureleves",
-          "mode": "time",
-          "reps": 10,
-          "sets": 3,
-          "seconds": 40,
-          "rest": 20
-        }
-      ],
+      "main": [],
       "cooldown": []
     }
   },
