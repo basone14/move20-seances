@@ -32,6 +32,15 @@
           "sets": 3,
           "seconds": 40,
           "rest": 20
+        },
+        {
+          "id": "e-mxhexgpl-vprf2",
+          "exerciseId": "pompes-sur-les-genoux",
+          "mode": "time",
+          "reps": 10,
+          "sets": 3,
+          "seconds": 40,
+          "rest": 20
         }
       ],
       "cooldown": []
