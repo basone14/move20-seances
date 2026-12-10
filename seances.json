@@ -23,7 +23,8 @@
           "reps": 10,
           "sets": 3,
           "seconds": 40,
-          "rest": 20
+          "rest": 20,
+          "linkNext": true
         },
         {
           "id": "e-mxhex6m8-johtl",
