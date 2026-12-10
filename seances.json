@@ -1,5 +1,23 @@
 {
   "version": 1,
-  "plans": {},
+  "plans": {
+    "2026-12-07|1|debutant": {
+      "title": "Séance 1",
+      "focus": "",
+      "warmup": [],
+      "main": [
+        {
+          "id": "e-mxhdq3dj-ewyd5",
+          "exerciseId": "pompes-pieds-sureleves",
+          "mode": "time",
+          "reps": 10,
+          "sets": 3,
+          "seconds": 40,
+          "rest": 20
+        }
+      ],
+      "cooldown": []
+    }
+  },
   "fiches": {}
 }
