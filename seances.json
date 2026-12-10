@@ -22,7 +22,7 @@
           "mode": "time",
           "reps": 10,
           "sets": 3,
-          "seconds": 40,
+          "seconds": 30,
           "rest": 20,
           "linkNext": true
         },
